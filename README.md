@@ -163,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1103-distribute-candies-to-people](https://github.com/ankushkedar5/leetcode_DSA_Practice/tree/master/1103-distribute-candies-to-people) |
 | [1137-n-th-tribonacci-number](https://github.com/ankushkedar5/leetcode_DSA_Practice/tree/master/1137-n-th-tribonacci-number) |
 | [1154-day-of-the-year](https://github.com/ankushkedar5/leetcode_DSA_Practice/tree/master/1154-day-of-the-year) |
+| [1185-day-of-the-week](https://github.com/ankushkedar5/leetcode_DSA_Practice/tree/master/1185-day-of-the-week) |
 ## String
 |  |
 | ------- |
