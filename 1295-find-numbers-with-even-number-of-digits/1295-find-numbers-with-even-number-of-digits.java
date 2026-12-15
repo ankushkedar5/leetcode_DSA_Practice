@@ -1,15 +1,16 @@
 class Solution {
     public int findNumbers(int[] nums) {
-        int ans = 0;
-        for(int num : nums) {
-            int count = 0;
-            while(num > 0) {
-                num /= 10;
-                count++;
+        int count = 0;
+        for(int i=0; i<nums.length; i++) {
+
+            int temp = nums[i];
+            int digits = 0;
+            while(temp > 0) {
+                temp /= 10;
+                digits++;
             }
-            ans += count % 2 == 0 ? 1 : 0;
-            count = 0;
+            count += digits % 2 == 0 ? 1 : 0;
         }
-        return ans;
+        return count;
     }
 }
