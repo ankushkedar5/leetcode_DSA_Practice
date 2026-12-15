@@ -6,8 +6,9 @@ class Solution {
             int temp = nums[i];
             int digits = 0;
             while(temp > 0) {
-                temp /= 10;
                 digits++;
+                temp /= 10;
+                
             }
             count += digits % 2 == 0 ? 1 : 0;
         }
