@@ -7,7 +7,7 @@ class Solution {
             int digits = 0;
             while(temp > 0) {
                 digits++;
-                temp = temp / 10;
+                temp /= 10;
                 
             }
             count += digits % 2 == 0 ? 1 : 0;
