@@ -11,6 +11,7 @@ class Solution {
             arr[j] = num - 2 * num;
             num--;
         }
+        
         if(n % 2 != 0) {
             arr[n-1] = 0;
         }
