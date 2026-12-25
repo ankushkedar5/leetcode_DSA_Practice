@@ -191,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/ankushkedar5/leetcode_DSA_Practice/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1317-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/ankushkedar5/leetcode_DSA_Practice/tree/master/1317-convert-integer-to-the-sum-of-two-no-zero-integers) |
 | [1323-maximum-69-number](https://github.com/ankushkedar5/leetcode_DSA_Practice/tree/master/1323-maximum-69-number) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/ankushkedar5/leetcode_DSA_Practice/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## String
 |  |
 | ------- |
@@ -449,6 +450,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/ankushkedar5/leetcode_DSA_Practice/tree/master/0832-flipping-an-image) |
 | [0868-binary-gap](https://github.com/ankushkedar5/leetcode_DSA_Practice/tree/master/0868-binary-gap) |
 | [1009-complement-of-base-10-integer](https://github.com/ankushkedar5/leetcode_DSA_Practice/tree/master/1009-complement-of-base-10-integer) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/ankushkedar5/leetcode_DSA_Practice/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
