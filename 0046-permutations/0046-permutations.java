@@ -1,6 +1,6 @@
 class Solution {
     public static void permutations(List<Integer> input, List<Integer> output, List<List<Integer>> result) {
-        if(input.size() == 0) {
+        if(input.isEmpty()) {
             result.add(new ArrayList<>(output));
             return;
         }
