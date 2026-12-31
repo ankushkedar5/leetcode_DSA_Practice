@@ -199,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1323-maximum-69-number](https://github.com/ankushkedar5/leetcode_DSA_Practice/tree/master/1323-maximum-69-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/ankushkedar5/leetcode_DSA_Practice/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ankushkedar5/leetcode_DSA_Practice/tree/master/1352-product-of-the-last-k-numbers) |
+| [1360-number-of-days-between-two-dates](https://github.com/ankushkedar5/leetcode_DSA_Practice/tree/master/1360-number-of-days-between-two-dates) |
 ## String
 |  |
 | ------- |
@@ -260,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1221-split-a-string-in-balanced-strings](https://github.com/ankushkedar5/leetcode_DSA_Practice/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1309-decrypt-string-from-alphabet-to-integer-mapping](https://github.com/ankushkedar5/leetcode_DSA_Practice/tree/master/1309-decrypt-string-from-alphabet-to-integer-mapping) |
 | [1332-remove-palindromic-subsequences](https://github.com/ankushkedar5/leetcode_DSA_Practice/tree/master/1332-remove-palindromic-subsequences) |
+| [1360-number-of-days-between-two-dates](https://github.com/ankushkedar5/leetcode_DSA_Practice/tree/master/1360-number-of-days-between-two-dates) |
 ## Trie
 |  |
 | ------- |
