@@ -1,6 +1,6 @@
 class Solution {
     public String sortString(String s) {
-        
+
         int[] count = new int[26];
         for(char c : s.toCharArray()) {
             count[c - 'a']++;
@@ -24,6 +24,7 @@ class Solution {
                 }
             }
         }
+        
         return result.toString();
     }
 }
